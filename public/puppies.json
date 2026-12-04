@@ -5,7 +5,7 @@
     { "name": "Mr. Goodbar", "collar": "Orange Collar", "sex": "Male", "status": "available", "photo": "images/mr-goodbar.jpg" },
     { "name": "Baby Ruth", "collar": "Yellow Collar", "sex": "Female", "status": "reserved", "photo": "images/baby-ruth.jpg" },
     { "name": "Reese's", "collar": "Pink Collar", "sex": "Female", "status": "available", "photo": "images/reeses.jpg" },
-    { "name": "Heath", "collar": "Red Collar", "sex": "Male", "status": "available", "photo": "images/heath.jpg" },
+    { "name": "Heath", "collar": "Red Collar", "sex": "Male", "status": "reserved", "photo": "images/heath.jpg" },
     { "name": "KitKat", "collar": "Purple Collar", "sex": "Female", "status": "available", "photo": "images/kitkat.jpg" },
     { "name": "Hershey's", "collar": "White Collar", "sex": "Female", "status": "available", "photo": "images/hersheys.jpg" }
   ]
