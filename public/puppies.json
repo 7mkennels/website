@@ -1,6 +1,6 @@
 {
   "puppies": [
-    { "name": "Snickers", "collar": "Blue Collar", "sex": "Male", "status": "available", "photo": "images/snickers.jpg" },
+    { "name": "Snickers", "collar": "Blue Collar", "sex": "Male", "status": "reserved", "photo": "images/snickers.jpg" },
     { "name": "Twix", "collar": "Green Collar", "sex": "Male", "status": "reserved", "photo": "images/twix.jpg" },
     { "name": "Mr. Goodbar", "collar": "Orange Collar", "sex": "Male", "status": "reserved", "photo": "images/mr-goodbar.jpg" },
     { "name": "Baby Ruth", "collar": "Yellow Collar", "sex": "Female", "status": "reserved", "photo": "images/baby-ruth.jpg" },
